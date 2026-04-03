@@ -1,0 +1,187 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #1f2937;
+  background: #f7f5f2;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: linear-gradient(180deg, #f9f6f2 0%, #f4efe8 100%);
+}
+
+button, textarea, select {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 32px 16px 48px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #3f3a36;
+}
+
+.tagline {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+  color: #7a6655;
+}
+
+.subtitle {
+  max-width: 720px;
+  margin: 0 auto;
+  color: #5b534c;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(120, 100, 90, 0.14);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(80, 61, 43, 0.08);
+}
+
+.form-card {
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #4a423b;
+}
+
+textarea, select {
+  width: 100%;
+  border: 1px solid #d9cfc3;
+  border-radius: 14px;
+  padding: 14px 16px;
+  background: #fffdfb;
+  color: #2b2927;
+  margin-bottom: 16px;
+  outline: none;
+}
+
+textarea:focus, select:focus {
+  border-color: #b08d72;
+  box-shadow: 0 0 0 3px rgba(176, 141, 114, 0.15);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.primary-btn {
+  width: 100%;
+  border: none;
+  border-radius: 14px;
+  padding: 14px 18px;
+  background: #8a6b52;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.primary-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.examples {
+  margin-top: 18px;
+}
+
+.examples-title {
+  margin-bottom: 10px;
+  color: #5f564d;
+  font-weight: 600;
+}
+
+.example-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.example-btn, .copy-btn {
+  border: 1px solid #d8cdc1;
+  background: white;
+  color: #4b433c;
+  border-radius: 12px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.error {
+  margin-top: 14px;
+  color: #b42318;
+  font-weight: 500;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.result-card {
+  padding: 20px;
+}
+
+.result-card h3 {
+  margin: 0;
+  font-size: 1rem;
+  color: #53493f;
+}
+
+.result-card p {
+  margin: 12px 0 0;
+  color: #2f2a26;
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .grid, .results-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 2.35rem;
+  }
+}

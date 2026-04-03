@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Between</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div class="container">
+      <header class="hero">
+        <h1>Between</h1>
+        <p class="tagline">For the things you feel deeply but struggle to say out loud.</p>
+        <p class="subtitle">
+          Describe a difficult situation. Between helps you reflect on what may be underneath,
+          why it feels hard, and what gentle next step you could take.
+        </p>
+      </header>
+
+      <section class="card form-card">
+        <label class="label">Describe what you are dealing with</label>
+        <textarea id="situation" rows="8" placeholder="Example: I want to tell my friend I felt hurt, but I keep avoiding the conversation because I don't want conflict."></textarea>
+
+        <div class="grid">
+          <div>
+            <label class="label">Who is this about?</label>
+            <select id="person_type">
+              <option value="friend">Friend</option>
+              <option value="parent">Parent</option>
+              <option value="partner">Partner</option>
+              <option value="coworker">Coworker</option>
+              <option value="boss">Boss</option>
+              <option value="self">Self</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="label">What do you want most?</label>
+            <select id="goal">
+              <option value="clarity">Clarity</option>
+              <option value="honesty">Honesty</option>
+              <option value="closure">Closure</option>
+              <option value="boundary">Boundary</option>
+              <option value="support">Support</option>
+              <option value="apology">Apology</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="label">How ready are you?</label>
+            <select id="readiness">
+              <option value="not ready">Not ready</option>
+              <option value="somewhat ready" selected>Somewhat ready</option>
+              <option value="ready">Ready</option>
+            </select>
+          </div>
+        </div>
+
+        <button id="analyzeBtn" class="primary-btn">Help me understand this</button>
+
+        <div class="examples">
+          <p class="examples-title">Try an example:</p>
+          <div class="example-buttons">
+            <button class="example-btn" data-text="I want to tell my friend I felt hurt by something they did, but I keep avoiding it because I don't want drama.">Friend</button>
+            <button class="example-btn" data-text="I need to tell my parents that I have been feeling overwhelmed, but I keep pretending everything is fine.">Parents</button>
+            <button class="example-btn" data-text="I want to set a boundary at work, but I am scared of sounding difficult or ungrateful.">Work</button>
+          </div>
+        </div>
+
+        <p id="error" class="error"></p>
+      </section>
+
+      <section id="results" class="results-grid hidden"></section>
+    </div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
